@@ -1,2 +1,22 @@
-# cloud-devops-learning
-My hands-on Cloud and DevOps learning journey
+# Cloud & DevOps Learning Journey
+
+This repository documents my hands-on journey
+towards becoming a Cloud/DevOps Engineer.
+
+## Learning Areas
+
+- Linux
+- Git and GitHub
+- AWS
+- Python and Bash
+- Docker
+- Terraform
+- Kubernetes
+- CI/CD
+- Cloud Monitoring
+- DevSecOps
+
+## Goal
+
+Build practical cloud infrastructure projects
+and develop industry-ready engineering skills.

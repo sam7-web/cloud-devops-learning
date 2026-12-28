@@ -20,3 +20,7 @@ towards becoming a Cloud/DevOps Engineer.
 
 Build practical cloud infrastructure projects
 and develop industry-ready engineering skills.
+
+## Git Branching Practice
+
+This section was added inside the feature/learning-branches branch.

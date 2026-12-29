@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+.env.*
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+*.tmp

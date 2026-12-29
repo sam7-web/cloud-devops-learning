@@ -1,6 +1,6 @@
 # Cloud & DevOps Learning Journey
 
-This repository documents my hands-on journey
+This repository documents my AWS Cloud Engineering journey.
 towards becoming a Cloud/DevOps Engineer.
 
 ## Learning Areas
